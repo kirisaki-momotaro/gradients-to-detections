@@ -1,4 +1,4 @@
-# Computer Vision
+# From Image Gradients to Sign and Face Detection
 
 **Technical University of Crete (TUC) · Spring 2021**<br>
 MATLAB lab exercise 3 · [Original report in Greek](Report.pdf)
